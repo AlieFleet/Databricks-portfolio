@@ -3,7 +3,7 @@
 Use this as a flexible checklist, not a rigid syllabus. Mark a topic complete only after you can explain it and demonstrate it in a notebook.
 
 ## 1. Platform fundamentals
-- [ ] Navigate the Databricks workspace
+- [/] Navigate the Databricks workspace
 - [ ] Understand notebooks and supported languages
 - [ ] Understand compute and session lifecycle
 - [ ] Connect a Git repository
